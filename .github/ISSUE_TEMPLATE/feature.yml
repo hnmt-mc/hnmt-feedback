@@ -1,20 +1,22 @@
 name: 提案
-description: あったらいいな、こうしてほしいと思うことを知らせます。
+description: 欲しい機能、変えてほしいこと、イベントの案
 labels: ["提案"]
 body:
-  - type: textarea
-    id: problem
+  - type: markdown
     attributes:
-      label: 何に困っていますか
-      description: どんな場面で不便か、もっと楽しくしたいのはどこかを教えてください。
-    validations:
-      required: true
+      value: |
+        このページは誰でも読めます。悪用できる不具合や通報は書かずに、[Discord](https://discord.hnmt.jp) のチケットから知らせてください。
   - type: textarea
     id: idea
     attributes:
       label: どうなるとうれしいですか
+      description: 思いつきでも大丈夫です。
     validations:
       required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 今どんなところで困っていますか
   - type: dropdown
     id: server
     attributes:
@@ -25,12 +27,10 @@ body:
         - ロビー
         - 全体
         - わからない
-    validations:
-      required: true
   - type: checkboxes
     id: check
     attributes:
       label: 確認
       options:
-        - label: 個人情報は書いていません
+        - label: 個人情報や、悪用できる方法は書いていません
           required: true

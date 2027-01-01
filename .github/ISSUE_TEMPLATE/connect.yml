@@ -1,0 +1,57 @@
+name: 接続できない・重い
+description: 入れない、途中で落ちる、動きが重い
+labels: ["接続"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        このページは誰でも読めます。悪用できる不具合や通報は書かずに、[Discord](https://discord.hnmt.jp) のチケットから知らせてください。
+  - type: dropdown
+    id: problem
+    attributes:
+      label: どんな状態ですか
+      options:
+        - サーバーに入れない
+        - 途中で切断される
+        - 動きが重い・カクつく
+        - その他
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Java版と統合版のどちらですか
+      options:
+        - Java版
+        - 統合版（スマホ・タブレット）
+        - 統合版（Switch）
+        - 統合版（PlayStation・Xbox）
+        - 統合版（Windows）
+        - わからない
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: どうやって入ろうとしましたか
+      options:
+        - サーバーのアドレスから
+        - フレンド欄から（統合版）
+        - わからない
+  - type: input
+    id: when
+    attributes:
+      label: いつ起きましたか
+      placeholder: "例）1月1日の20時ごろ"
+  - type: textarea
+    id: detail
+    attributes:
+      label: 出たメッセージや様子
+      description: 写真や動画があれば、この欄に貼ってください。エラーの画面があると助かります。IPアドレスが写っていたら隠してください。
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 確認
+      options:
+        - label: 個人情報や、悪用できる方法は書いていません
+          required: true

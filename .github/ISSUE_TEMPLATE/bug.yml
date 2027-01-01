@@ -1,11 +1,19 @@
 name: 不具合の報告
-description: うまく動かない、おかしいと思ったことを知らせます。
+description: うまく動かない、おかしいと思ったこと
 labels: ["不具合"]
 body:
   - type: markdown
     attributes:
       value: |
         このページは誰でも読めます。悪用できる不具合や通報は書かずに、[Discord](https://discord.hnmt.jp) のチケットから知らせてください。
+  - type: textarea
+    id: what
+    attributes:
+      label: 何が起きましたか
+      description: 写真や動画があれば、この欄に貼ってください。ひとことでも大丈夫です。
+      placeholder: "例）資源で /home を打ったら戻れなかった"
+    validations:
+      required: true
   - type: dropdown
     id: server
     attributes:
@@ -14,8 +22,7 @@ body:
         - 日ノ本（メイン）
         - 資源
         - ロビー
-        - 接続するとき
-        - テクスチャ（見た目）
+        - 全体
         - わからない
     validations:
       required: true
@@ -29,36 +36,17 @@ body:
         - 統合版（Switch）
         - 統合版（PlayStation・Xbox）
         - 統合版（Windows）
-    validations:
-      required: true
+        - わからない
   - type: input
     id: when
     attributes:
       label: いつ起きましたか
-      placeholder: 例）1月1日の20時ごろ
-    validations:
-      required: true
+      placeholder: "例）1月1日の20時ごろ"
   - type: textarea
     id: steps
     attributes:
-      label: 何をしたら起きましたか
-      placeholder: |
-        例）
-        1. 資源でホームに戻った
-        2. ネザーポータルに入った
-    validations:
-      required: true
-  - type: textarea
-    id: actual
-    attributes:
-      label: どうなりましたか
-      description: 画面の写真があれば、この欄に貼ってください。名前などが写っていないか確かめてください。
-    validations:
-      required: true
-  - type: textarea
-    id: expected
-    attributes:
-      label: 本当はどうなってほしいですか
+      label: その前に何をしましたか
+      placeholder: "例）ホームに戻ろうとした"
   - type: checkboxes
     id: check
     attributes:

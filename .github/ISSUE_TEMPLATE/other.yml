@@ -1,0 +1,22 @@
+name: 質問・感想・その他
+description: どれにも当てはまらないこと、仕様かどうか分からないこと
+labels: ["その他"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        このページは誰でも読めます。悪用できる不具合や通報は書かずに、[Discord](https://discord.hnmt.jp) のチケットから知らせてください。
+  - type: textarea
+    id: body
+    attributes:
+      label: 内容
+      description: 写真や動画があれば、この欄に貼ってください。
+    validations:
+      required: true
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 確認
+      options:
+        - label: 個人情報や、悪用できる方法は書いていません
+          required: true
