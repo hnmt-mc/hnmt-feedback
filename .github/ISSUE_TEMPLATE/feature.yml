@@ -1,5 +1,5 @@
 name: 機能の提案
-description: 欲しい機能、変えてほしいこと、イベントの案
+description: 欲しい機能／変えてほしいこと／イベントの案
 labels: ["提案"]
 body:
   - type: markdown
@@ -32,5 +32,5 @@ body:
     attributes:
       label: 確認
       options:
-        - label: 個人情報や、悪用できる方法は書いていません
+        - label: 個人情報や悪用できる方法は書いていません
           required: true

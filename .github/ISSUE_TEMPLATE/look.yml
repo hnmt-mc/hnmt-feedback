@@ -1,5 +1,5 @@
 name: 見た目・文章のおかしいところ
-description: 表示の崩れ、見えないアイテム、誤字、分かりにくい説明
+description: 表示の崩れ／見えないアイテム／誤字／分かりにくい説明
 labels: ["見た目"]
 body:
   - type: markdown
@@ -34,5 +34,5 @@ body:
     attributes:
       label: 確認
       options:
-        - label: 個人情報や、悪用できる方法は書いていません
+        - label: 個人情報や悪用できる方法は書いていません
           required: true
