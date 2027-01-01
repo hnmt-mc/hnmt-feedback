@@ -1,0 +1,38 @@
+name: 見た目・文章のおかしいところ
+description: 表示の崩れ、見えないアイテム、誤字、分かりにくい説明
+labels: ["見た目"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        このページは誰でも読めます。悪用できる不具合や通報は書かずに、[Discord](https://discord.hnmt.jp) のチケットから知らせてください。
+  - type: textarea
+    id: what
+    attributes:
+      label: どこがおかしいですか
+      description: 写真や動画があれば、この欄に貼ってください。
+      placeholder: "例）鑑定の画面で名前が途中で切れる"
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Java版と統合版のどちらですか
+      options:
+        - Java版
+        - 統合版（スマホ・タブレット）
+        - 統合版（Switch）
+        - 統合版（PlayStation・Xbox）
+        - 統合版（Windows）
+        - わからない
+  - type: textarea
+    id: expected
+    attributes:
+      label: どう直るとよいですか
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 確認
+      options:
+        - label: 個人情報や、悪用できる方法は書いていません
+          required: true
