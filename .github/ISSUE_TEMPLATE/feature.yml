@@ -1,0 +1,36 @@
+name: 提案
+description: あったらいいな、こうしてほしいと思うことを知らせます。
+labels: ["提案"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 何に困っていますか
+      description: どんな場面で不便か、もっと楽しくしたいのはどこかを教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: どうなるとうれしいですか
+    validations:
+      required: true
+  - type: dropdown
+    id: server
+    attributes:
+      label: どのサーバーの話ですか
+      options:
+        - 日ノ本（メイン）
+        - 資源
+        - ロビー
+        - 全体
+        - わからない
+    validations:
+      required: true
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 確認
+      options:
+        - label: 個人情報は書いていません
+          required: true

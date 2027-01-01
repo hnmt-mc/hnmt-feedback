@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 悪用できる不具合・通報・処分の相談
+    url: https://discord.hnmt.jp
+    about: 公開の場所には書かず、Discord のチケットから知らせてください。
